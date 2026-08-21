@@ -1,3 +1,5 @@
+
+
 # GraphWriter
 
 [![Test and Deploy to PyPI](https://github.com/COLVERTYETY/GraphWriter/actions/workflows/python-publish.yml/badge.svg)](https://github.com/COLVERTYETY/GraphWriter/actions/workflows/python-publish.yml)
@@ -71,7 +73,7 @@ writer.close()
 
 ```
 
-The `GraphWriter` class is initialized with a `SummaryWriter` object, along with optional arguments for setting the maximum number of lines for print statements and progress bars. The `add_scalar` method is used to log scalar values to TensorBoard, and the `track` method is utilized to create progress bars for iterable processes.
+The `GraphWriter` class is initialized with a `SummaryWriter` object, along with optional arguments `max_print_lines` and `max_progress_lines` for setting the maximum number of lines for print statements and progress bars. The `add_scalar` method is used to log scalar values to TensorBoard, and the `track` method is utilized to create progress bars for iterable processes.
 
 ## Methods
 
